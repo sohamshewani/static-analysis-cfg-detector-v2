@@ -1,0 +1,8 @@
+build script
+    repositories {
+        mavenCentral()
+    }
+    dependencies {
+        implementation 'org.javassist:javassist:3.28.0-GA'
+        implementation 'org.apache.commons:commons-lang3:3.12.0'
+    }

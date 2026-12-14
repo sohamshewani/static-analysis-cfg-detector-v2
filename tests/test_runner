@@ -1,0 +1,10 @@
+import unittest
+
+from com.example.cfgdetector import CfgDetector
+
+class TestCfgDetector(unittest.TestCase):
+    def test_detection(self):
+        # Mock bytecode or use test-bytecode.jar
+        detector = CfgDetector()
+        result = detector.detect_cfg()
+        self.assertIsNotNone(result)
